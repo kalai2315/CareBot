@@ -1,0 +1,10 @@
+mem0ai
+google-generativeai
+google-ai-generativelanguage
+python-dotenv
+qdrant-client
+langchain-google-genai
+mem0
+pinecone
+pinecone-text
+dateparser
