@@ -3,7 +3,7 @@
 A compassionate AI assistant built with Streamlit, Gemini LLM, Pinecone, and Mem0 to provide empathetic companionship for elderly individuals.
 The bot remembers user routines, hobbies, preferences, and important personal details, making conversations warm and personalized.
 
-## Features
+### Features
 
 Empathetic Conversations – Replies in a kind, supportive, and friendly manner.
 
@@ -15,7 +15,7 @@ Date Normalization – Converts vague terms like "yesterday" or "next week" into
 
 Fast and Interactive UI – Built using Streamlit for easy use.
 
-## Tech Stack
+### Tech Stack
 
 Streamlit
  – UI for conversations
@@ -32,19 +32,19 @@ Mem0
 dateparser
  – Natural language date handling
 
-## Project Structure
+### Project Structure
 
 .
 ├── carebot.py            # Main Streamlit app
 ├── requirements.txt  # Python dependencies
 ├── README.md 
 
-## Create a Virtual Environment
+### Create a Virtual Environment
 
 python -m venv venv
 source venv/bin/activate 
 
-## Install Dependencies
+### Install Dependencies
 
 mem0
 pinecone
@@ -53,16 +53,16 @@ dateparser
 google-generativeai
 python-dotenv
 
-## Set Environment Variables
+### Set Environment Variables
 
 GEMINI_API_KEY=your_gemini_api_key
 PINECONE_API_KEY=your_pinecone_api_key
 
-## Run the Application
+### Run the Application
 
 streamlit run carebot.py
 
-## Usage
+### Usage
 
 Open the Streamlit app in your browser.
 
@@ -72,7 +72,7 @@ Start chatting with CareBot.
 
 The bot remembers your preferences, hobbies, routines, and moods across sessions.
 
-## Example Conversation
+### Example Conversation
 
 You: I usually go for a walk in the evening.  
 CareBot: That’s wonderful! Evening walks are such a refreshing way to stay active.
